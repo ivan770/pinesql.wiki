@@ -11,9 +11,11 @@ Parameter: `your-sql-request`
 ## querydb
 Send query to database
 
-Main: `querydb your-server-host username password database`
+Main: `querydb your-server-host username password database build`
 
 Parameter: `your-sql-request`
+
+**build available only in PineSQL newer than 1.3.0**
 ## clear
 Clear logs
 
