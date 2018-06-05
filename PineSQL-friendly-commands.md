@@ -24,3 +24,7 @@ Main: `clear`
 Exit PineSQL
 
 Main: `exit`
+## help
+Open this page in default browser
+
+Main: `help`
