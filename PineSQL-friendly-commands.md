@@ -28,3 +28,5 @@ Main: `exit`
 Open this page in default browser
 
 Main: `help`
+
+**help available only in PineSQL newer than 1.6.0**
